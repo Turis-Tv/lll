@@ -1,0 +1,84 @@
+Uri: https://fonts.googleapis.com/css2?family=Comfortaa:wght@300;400;500;600;700&family=Roboto&display=swap
+File Name: C:\Users\M.T\Pictures\Site-Kopya\Nieuwe map (150)\maheshwarravuri.com\css2
+Content Type: text/css
+
+Uri: https://fonts.gstatic.com/s/comfortaa/v47/1Pt_g8LJRfWJmhDAuUsSQamb1W0lwk4S4bbLPrQ.ttf
+File Name: C:\Users\M.T\Pictures\Site-Kopya\Nieuwe map (150)\maheshwarravuri.com\s\comfortaa\v47\1Pt_g8LJRfWJmhDAuUsSQamb1W0lwk4S4bbLPrQ.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/comfortaa/v47/1Pt_g8LJRfWJmhDAuUsSQamb1W0lwk4S4TbMPrQ.ttf
+File Name: C:\Users\M.T\Pictures\Site-Kopya\Nieuwe map (150)\maheshwarravuri.com\s\comfortaa\v47\1Pt_g8LJRfWJmhDAuUsSQamb1W0lwk4S4TbMPrQ.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/comfortaa/v47/1Pt_g8LJRfWJmhDAuUsSQamb1W0lwk4S4VrMPrQ.ttf
+File Name: C:\Users\M.T\Pictures\Site-Kopya\Nieuwe map (150)\maheshwarravuri.com\s\comfortaa\v47\1Pt_g8LJRfWJmhDAuUsSQamb1W0lwk4S4VrMPrQ.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/comfortaa/v47/1Pt_g8LJRfWJmhDAuUsSQamb1W0lwk4S4WjMPrQ.ttf
+File Name: C:\Users\M.T\Pictures\Site-Kopya\Nieuwe map (150)\maheshwarravuri.com\s\comfortaa\v47\1Pt_g8LJRfWJmhDAuUsSQamb1W0lwk4S4WjMPrQ.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/comfortaa/v47/1Pt_g8LJRfWJmhDAuUsSQamb1W0lwk4S4Y_LPrQ.ttf
+File Name: C:\Users\M.T\Pictures\Site-Kopya\Nieuwe map (150)\maheshwarravuri.com\s\comfortaa\v47\1Pt_g8LJRfWJmhDAuUsSQamb1W0lwk4S4Y_LPrQ.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/roboto/v49/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWubEbWmT.ttf
+File Name: C:\Users\M.T\Pictures\Site-Kopya\Nieuwe map (150)\maheshwarravuri.com\s\roboto\v49\KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWubEbWmT.ttf
+Content Type: font/ttf
+
+Uri: https://maheshwarravuri.com/
+File Name: C:\Users\M.T\Pictures\Site-Kopya\Nieuwe map (150)\maheshwarravuri.com\index.htm
+Content Type: text/html
+
+Uri: https://maheshwarravuri.com/astro.svg
+File Name: C:\Users\M.T\Pictures\Site-Kopya\Nieuwe map (150)\maheshwarravuri.com\astro.svg
+Content Type: image/svg+xml
+
+Uri: https://maheshwarravuri.com/cloudflare.svg
+File Name: C:\Users\M.T\Pictures\Site-Kopya\Nieuwe map (150)\maheshwarravuri.com\cloudflare.svg
+Content Type: image/svg+xml
+
+Uri: https://maheshwarravuri.com/e/DCTgdEH6.mjs
+File Name: C:\Users\M.T\Pictures\Site-Kopya\Nieuwe map (150)\maheshwarravuri.com\e\DCTgdEH6.mjs
+Content Type: application/javascript
+
+Uri: https://maheshwarravuri.com/elysia.svg
+File Name: C:\Users\M.T\Pictures\Site-Kopya\Nieuwe map (150)\maheshwarravuri.com\elysia.svg
+Content Type: image/svg+xml
+
+Uri: https://maheshwarravuri.com/favicon.svg
+File Name: C:\Users\M.T\Pictures\Site-Kopya\Nieuwe map (150)\maheshwarravuri.com\favicon.svg
+Content Type: image/svg+xml
+
+Uri: https://maheshwarravuri.com/flutter.svg
+File Name: C:\Users\M.T\Pictures\Site-Kopya\Nieuwe map (150)\maheshwarravuri.com\flutter.svg
+Content Type: image/svg+xml
+
+Uri: https://maheshwarravuri.com/github.png
+File Name: C:\Users\M.T\Pictures\Site-Kopya\Nieuwe map (150)\maheshwarravuri.com\github.png
+Content Type: image/png
+
+Uri: https://maheshwarravuri.com/profile.png
+File Name: C:\Users\M.T\Pictures\Site-Kopya\Nieuwe map (150)\maheshwarravuri.com\profile.png
+Content Type: image/png
+
+Uri: https://maheshwarravuri.com/svelte.svg
+File Name: C:\Users\M.T\Pictures\Site-Kopya\Nieuwe map (150)\maheshwarravuri.com\svelte.svg
+Content Type: image/svg+xml
+
+Uri: https://maheshwarravuri.com/swift.svg
+File Name: C:\Users\M.T\Pictures\Site-Kopya\Nieuwe map (150)\maheshwarravuri.com\swift.svg
+Content Type: image/svg+xml
+
+Uri: https://maheshwarravuri.com/twitter.png
+File Name: C:\Users\M.T\Pictures\Site-Kopya\Nieuwe map (150)\maheshwarravuri.com\twitter.png
+Content Type: image/png
+
+Uri: https://maheshwarravuri.com/typescript.svg
+File Name: C:\Users\M.T\Pictures\Site-Kopya\Nieuwe map (150)\maheshwarravuri.com\typescript.svg
+Content Type: image/svg+xml
+
+Uri: https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015
+File Name: C:\Users\M.T\Pictures\Site-Kopya\Nieuwe map (150)\maheshwarravuri.com\beacon.min.js\vcd15cbe7772f49c399c6a5babf22c1241717689176015
+Content Type: text/javascript
+
